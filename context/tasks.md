@@ -8,6 +8,7 @@ Update this file whenever a task starts, finishes, is parked or is dropped. Date
 ## Open questions (waiting on the owner)
 | Since | Question | Context |
 |---|---|---|
+| 2026-11-21 | First screen: live matches while typing (type-and-search) instead of Enter-only? | Wireframe only, not in the prototype: `~/Downloads/AI Onboarding Reviews - Type Search Wireframes/` (8 states + a live "Try it"; preview config `type-search-wireframes`, port 4204). |
 | 2026-11-18 | Google pill path: should "I'll do it later" on the form keep them connected (built) or behave like the skip-auth path? And should the Facebook pill get the same flow? | |
 | 2026-11-18 | Facebook: what does "I'll do it later" in the inbox lead to? | Built as: skip to social posts (agent). Figma shows the button only on the Facebook inbox. |
 | 2026-11-18 | Facebook numbers (100 today, next 150) are placeholders | Engineering to confirm Meta returns recommendation counts. |
