@@ -2,7 +2,7 @@
 
 One line per commit, newest first: `hash · date · summary`. Add the line in the same piece of work as the commit. A commit can't contain its own hash, so write `(pending)` and fill it in with the next commit.
 
-- (pending) · 2026-12-01 · First screen: search as you type (350 ms pause, 3+ characters; right side shows the loading rows then the matches; clearing the box brings the illustration back; Enter or the arrow still searches at once). Ported from Reviews V2, search only
+- b945b76 · 2026-12-01 · First screen: search as you type (350 ms pause, 3+ characters; right side shows the loading rows then the matches; clearing the box brings the illustration back; Enter or the arrow still searches at once). Ported from Reviews V2, search only
 - 19b5480 · 2026-11-20 · Publishers: "View All Publishers" opens the card into a list of the first 20 of the other publishers (Yahoo … Sygic) with grayscale logos, "Opt-in" on hover, "Opt-in All" and "Hide Publishers" (Figma 8902:98605); opt-in modal handles any publisher
 - 313bf2f · 2026-11-20 · Create path: typos in the location ("Siddhu Bhavan Road") still fill the form: Photon fuzzy search, then Nominatim reverse for city/state/PIN and the corrected street name
 - bf1bc1e · 2026-11-20 · Create path: no suggestions list; type, then Enter or the search icon shows the address on the map (Figma 8939:257 updated: no dropdown, search icon)
