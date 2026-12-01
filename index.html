@@ -1256,11 +1256,16 @@
         </span>
       </button>`;
 
-    form.addEventListener('submit', e => {
-      e.preventDefault();
-      const q = query.value.trim();
-      if (!q) return query.focus();
-
+    // Search as you type. After a short pause (3+ characters) the right side
+    // shows the results loading, then the matches, without pressing Enter. Enter or the
+    // arrow still searches straight away; clearing the box brings the illustration back.
+    const LIVE_PAUSE = 350;
+    const LIVE_MIN = 3;
+    let liveTimer;
+    let shownFor = '';  // the query the right side is showing (or loading) right now
+    function runSearch(q) {
+      if (q === shownFor) return;  // already showing it (e.g. Enter after the live search)
+      shownFor = q;
       clearTimeout(timer);
       empty.hidden = true;
       panel.hidden = false;
@@ -1277,6 +1282,27 @@
         status.textContent = `Found businesses related to “${found.parsed.name}”`;
         list.innerHTML = results.map(resultRow).join('') + createRow;
       }, SEARCH_DELAY);
+    }
+    function resetSearch() {  // back to the first state: illustration on the right
+      clearTimeout(liveTimer);
+      clearTimeout(timer);
+      shownFor = '';
+      panel.hidden = true;
+      panel.setAttribute('aria-busy', 'false');
+      empty.hidden = false;
+    }
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const q = query.value.trim();
+      if (!q) return query.focus();
+      clearTimeout(liveTimer);
+      runSearch(q);
+    });
+    query.addEventListener('input', () => {
+      clearTimeout(liveTimer);
+      const q = query.value.trim();
+      if (q.length < LIVE_MIN) { if (shownFor) resetSearch(); return; }
+      liveTimer = setTimeout(() => runSearch(q), LIVE_PAUSE);
     });
 
     // The submit button wakes up once there's something to search

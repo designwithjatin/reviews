@@ -6,7 +6,7 @@ Left = `aside.setup-panel` (steps). Right = `.workspace` panel. "Parent" = the A
 | # | Screen | Figma | Right panel | Left panel / progress |
 |---|---|---|---|---|
 | 1 | Search: empty | 10657:4151, button 10785:8965 | Illustration (updated 10673:3461) | Greeting "Hi John!" + search textarea |
-| 2 | Searching | 10657:4266 | Skeleton rows | — |
+| 2 | Searching | 10657:4266 | Skeleton rows (starts by itself after a 350 ms pause at 3+ characters, or on Enter / the arrow) | — |
 | 3 | Results | 10657:4329 | `.business` cards (hover: shadow + `#698EC4` outline) | — |
 | 3b | Create a new profile ("I don't see my business") | 8818:104432 (was 10768:18579) | `main#screen-create`, two columns: **left panel** (696px, white) with description (90px box), location search (Input-Search: type, then Enter or the search icon; looked up worldwide; Figma 8939:257) + live map (opens on the searched city, pins the found address); **right** (#F8F9FA) illustration of a Google search showing a finished Business Profile card ("Johnny's Pizzeria", 4.2 ★, photos) with a dotted arrow, captioned "Tell us a bit about your business. / We’ll handle the rest!". **Create Profile** (disabled until both filled) → screen 4, then the normal flow | No side panel. Back link on later screens = "Back to profile details" → returns here |
 | 3c | Google sign-in (new business only) | 10773:18769 | `#gauth`, a full-page Google-style account chooser opened by "Connect Google & Continue" when `cameFrom === 'create'`. Picking a row → toast "Your Google Business Profile has been created" → screens 8–10 (listings) | Back link hidden |

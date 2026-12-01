@@ -113,6 +113,9 @@ Newest first. Each entry: **date · decision**, why, and who decided (owner = Ja
 - **2026-10-16 · ↳ reply icon** drawn by hand (agent; awaiting the real Figma icon).
 - **2026-10-15 · Regenerate Writing Style shows a skeleton loader**: headings, stars and tag stay; bullets and pattern become grey bars (owner).
 
+## Search as you type (2026-12-01)
+- The first screen searches while you type: after a 350 ms pause and at least 3 characters, the right side shows the loading rows, then the matches. Typing the same query again does not re-run it. Fewer than 3 characters (or clearing the box) brings the illustration back. Enter or the arrow still searches immediately; a description still works. Ported from Reviews V2, which is where it was tried first.
+
 ## Profile & search (earlier)
 - **2026-10-21 · Coworking Space category; whole-word category matching** (owner reported "co working space" labelled Beauty Salon) (agent fix).
 - **2026-10-21 · Submit icon button in the search box** (owner: "for better usability"; Figma 10785:8965 / 9079). It's disabled until there's non-space text. The left magnifier is no longer a button (agent).
